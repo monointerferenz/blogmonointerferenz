@@ -5,8 +5,31 @@
   <link>https://blog.monointerferen.de/</link>
   <description>monointerferenz</description>
   <language>en</language>
-  <lastBuildDate>Fri, 23 Oct 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://blog.monointerferen.de/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Post title</title>
+    <link>https://blog.monointerferen.de/posts/2026-12-07-iannix-max-msp.html</link>
+    <guid isPermaLink="true">https://blog.monointerferen.de/posts/2026-12-07-iannix-max-msp.html</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <category>notes</category>
+    <description><![CDATA[<p>Start here. This is a plain HTML file: copy it, rename it, edit it, and run
+  <code>node build.mjs</code> in the project root.</p>
+
+  <h2>A heading</h2>
+  <p>Body text, with <a href="https://example.com">a link</a>, <strong>bold</strong>,
+  <em>emphasis</em>, and <code>inline code</code>.</p>
+
+  <pre><code class="language-js">// a code block
+const hello = "world";</code></pre>
+
+  <blockquote><p>A quotation.</p></blockquote>
+
+  <ul>
+    <li>a list item</li>
+    <li>another list item</li>
+  </ul>]]></description>
+  </item>
   <item>
     <title>Designing a Sematic Writing System</title>
     <link>https://blog.monointerferen.de/posts/2026-10-23-designing_a_sematic_writing_system.html</link>

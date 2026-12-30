@@ -3,10 +3,373 @@
    Fonts: IBM Plex Sans / Serif / Mono (loaded from the CDN in each page head)
    --------------------------------------------------------------------------- */
 
+   /* Ioskeley Mono — Normal Width */
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-Thin.woff2") format("woff2");
+     font-weight: 100;
+     font-style: normal;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-ThinItalic.woff2") format("woff2");
+     font-weight: 100;
+     font-style: italic;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-ExtraLight.woff2") format("woff2");
+     font-weight: 200;
+     font-style: normal;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-ExtraLightItalic.woff2") format("woff2");
+     font-weight: 200;
+     font-style: italic;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-Light.woff2") format("woff2");
+     font-weight: 300;
+     font-style: normal;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-LightItalic.woff2") format("woff2");
+     font-weight: 300;
+     font-style: italic;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiLight.woff2") format("woff2");
+     font-weight: 350;
+     font-style: normal;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiLightItalic.woff2") format("woff2");
+     font-weight: 350;
+     font-style: italic;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-Regular.woff2") format("woff2");
+     font-weight: 400;
+     font-style: normal;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-Italic.woff2") format("woff2");
+     font-weight: 400;
+     font-style: italic;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-Medium.woff2") format("woff2");
+     font-weight: 500;
+     font-style: normal;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-MediumItalic.woff2") format("woff2");
+     font-weight: 500;
+     font-style: italic;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiBold.woff2") format("woff2");
+     font-weight: 600;
+     font-style: normal;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiBoldItalic.woff2") format("woff2");
+     font-weight: 600;
+     font-style: italic;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-Bold.woff2") format("woff2");
+     font-weight: 700;
+     font-style: normal;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-BoldItalic.woff2") format("woff2");
+     font-weight: 700;
+     font-style: italic;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-ExtraBold.woff2") format("woff2");
+     font-weight: 800;
+     font-style: normal;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-ExtraBoldItalic.woff2") format("woff2");
+     font-weight: 800;
+     font-style: italic;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-Black.woff2") format("woff2");
+     font-weight: 900;
+     font-style: normal;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-BlackItalic.woff2") format("woff2");
+     font-weight: 900;
+     font-style: italic;
+     font-stretch: normal;
+     font-display: swap;
+   }
+
+   /* Ioskeley Mono — Semi-Condensed Width */
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedThin.woff2") format("woff2");
+     font-weight: 100;
+     font-style: normal;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedThinItalic.woff2") format("woff2");
+     font-weight: 100;
+     font-style: italic;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedExtraLight.woff2") format("woff2");
+     font-weight: 200;
+     font-style: normal;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedExtraLightItalic.woff2") format("woff2");
+     font-weight: 200;
+     font-style: italic;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedLight.woff2") format("woff2");
+     font-weight: 300;
+     font-style: normal;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedLightItalic.woff2") format("woff2");
+     font-weight: 300;
+     font-style: italic;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedSemiLight.woff2") format("woff2");
+     font-weight: 350;
+     font-style: normal;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedSemiLightItalic.woff2") format("woff2");
+     font-weight: 350;
+     font-style: italic;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensed.woff2") format("woff2");
+     font-weight: 400;
+     font-style: normal;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedItalic.woff2") format("woff2");
+     font-weight: 400;
+     font-style: italic;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedMedium.woff2") format("woff2");
+     font-weight: 500;
+     font-style: normal;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedMediumItalic.woff2") format("woff2");
+     font-weight: 500;
+     font-style: italic;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedSemiBold.woff2") format("woff2");
+     font-weight: 600;
+     font-style: normal;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedSemiBoldItalic.woff2") format("woff2");
+     font-weight: 600;
+     font-style: italic;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedBold.woff2") format("woff2");
+     font-weight: 700;
+     font-style: normal;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedBoldItalic.woff2") format("woff2");
+     font-weight: 700;
+     font-style: italic;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedExtraBold.woff2") format("woff2");
+     font-weight: 800;
+     font-style: normal;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedExtraBoldItalic.woff2") format("woff2");
+     font-weight: 800;
+     font-style: italic;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedBlack.woff2") format("woff2");
+     font-weight: 900;
+     font-style: normal;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+   @font-face {
+     font-family: "Ioskeley Mono";
+     src: url("./assets/Ioskeley-mono/IoskeleyMono-SemiCondensedBlackItalic.woff2") format("woff2");
+     font-weight: 900;
+     font-style: italic;
+     font-stretch: semi-condensed;
+     font-display: swap;
+   }
+
+
 :root {
-  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --serif: "IBM Plex Serif", Georgia, "Times New Roman", serif;
-  --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --sans: "Ioskeley Mono", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: "Ioskeley Mono", Georgia, "Times New Roman", serif;
+  --mono: "Ioskeley Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --bg: #fdfdfb;
   --fg: #1a1a1a;
